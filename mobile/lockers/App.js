@@ -34,7 +34,7 @@ export default function Index(props) {
   Sentry.captureMessage('Hello Sentry from Lockers');
 
   const firebaseConfig = {
-    apiKey: 'AIzaSyDdVUoR3k34VTXLMUmV5TO7o5Ns-f7OuMg',
+    apiKey: 'SUA_CHAVE_AQUI',
     authDomain: 'safe-92595.firebaseapp.com',
     databaseURL: 'https://safe-92595.firebaseio.com',
     projectId: 'safe-92595',
